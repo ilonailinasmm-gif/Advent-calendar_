@@ -189,7 +189,7 @@ window.GAME_DATA.days[1].tasks = [{
   left: ['Говорящий A', 'Говорящий B', 'Говорящий C', 'Говорящий D', 'Говорящий E'],
   options: ['They’re expensive', 'They’re beautiful', 'They’re boring', 'They’re colourful', 'They’re practical', 'They’re uncomfortable'],
   answer: [3, 6, 5, 1, 2],
-  hint: 'Обрати внимание на мнение каждого говорящего и причины, которые он приводит.',
+  hint: 'Подсказки к рубрикам: expensive — дорогие; beautiful — красивые; boring — скучные; colourful — разноцветные, яркие; practical — практичные, удобные для дела; uncomfortable — неудобные. Сначала определи, нравится ли человеку предмет и почему. При повторном прослушивании обращай внимание на слова о цене, внешнем виде и удобстве. Одна рубрика останется лишней.',
   explanation: 'A — boring; B — uncomfortable; C — practical; D — expensive; E — beautiful. Лишняя рубрика — colourful.'
 }];
 window.GAME_DATA.days[4].helperLine = 'Послушай песню и заполни пропущенные слова!';
